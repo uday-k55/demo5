@@ -1,0 +1,102 @@
+<section class="admin-dashboard-section">
+  <div class="container">
+    <div class="dashboard-header text-center mb-5">
+      <span class="badge bg-warning text-dark px-3 py-2 mb-2 text-uppercase fw-bold tracking-wide">Control Panel</span>
+      <h1 class="display-4 text-white fw-bold">Admin Dashboard</h1>
+      <p class="lead text-muted">Manage your restaurant branches, menus, chefs, and staff members from one central interface.</p>
+      <div class="header-line mx-auto"></div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Card 1: Add Staff -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card dashboard-card border-0 shadow-lg h-100">
+          <div class="card-body p-4 text-center d-flex flex-column justify-content-between">
+            <div>
+              <div class="icon-wrapper mb-4 mx-auto">
+                <i class="fas fa-users-cog fa-2x text-warning"></i>
+              </div>
+              <h3 class="card-title text-white h4 mb-3">Add Staff</h3>
+              <p class="card-text text-muted mb-4">
+                Register new restaurant staff, hosts, and wait staff to branches.
+              </p>
+            </div>
+            <button class="btn btn-outline-warning w-100 py-2 fw-semibold mt-auto" (click)="onAction('add-staff')">
+              Launch Action
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Add Chef -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card dashboard-card border-0 shadow-lg h-100">
+          <div class="card-body p-4 text-center d-flex flex-column justify-content-between">
+            <div>
+              <div class="icon-wrapper mb-4 mx-auto">
+                <i class="fas fa-user-tie fa-2x text-warning"></i>
+              </div>
+              <h3 class="card-title text-white h4 mb-3">Add Chef</h3>
+              <p class="card-text text-muted mb-4">
+                Onboard professional chefs, update their profiles and specialities.
+              </p>
+            </div>
+            <button class="btn btn-outline-warning w-100 py-2 fw-semibold mt-auto" (click)="onAction('add-chef')">
+              Launch Action
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Add New Branch -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card dashboard-card border-0 shadow-lg h-100">
+          <div class="card-body p-4 text-center d-flex flex-column justify-content-between">
+            <div>
+              <div class="icon-wrapper mb-4 mx-auto">
+                <i class="fas fa-store fa-2x text-warning"></i>
+              </div>
+              <h3 class="card-title text-white h4 mb-3">Add New Branch</h3>
+              <p class="card-text text-muted mb-4">
+                Establish a new restaurant location, configure contact info and hours.
+              </p>
+            </div>
+            <button class="btn btn-outline-warning w-100 py-2 fw-semibold mt-auto" (click)="onAction('add-branch')">
+              Launch Action
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Add New Menu -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card dashboard-card border-0 shadow-lg h-100">
+          <div class="card-body p-4 text-center d-flex flex-column justify-content-between">
+            <div>
+              <div class="icon-wrapper mb-4 mx-auto">
+                <i class="fas fa-book-open fa-2x text-warning"></i>
+              </div>
+              <h3 class="card-title text-white h4 mb-3">Add New Menu</h3>
+              <p class="card-text text-muted mb-4">
+                Create menu categories, add seasonal dishes and QR code configs.
+              </p>
+            </div>
+            <button class="btn btn-outline-warning w-100 py-2 fw-semibold mt-auto" (click)="onAction('add-menu')">
+              Launch Action
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Action Status Log Placeholder -->
+    <div class="row mt-5" *ngIf="lastAction">
+      <div class="col-12">
+        <div class="alert alert-dark border-secondary text-white-50 text-center mb-0 p-3 shadow-sm rounded-3">
+          <i class="fas fa-info-circle text-warning me-2"></i>
+          Triggered Action: <strong class="text-white">{{ lastAction }}</strong>. Complete feature implementation is coming soon!
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
